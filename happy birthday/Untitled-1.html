@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday simon🎂</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: ,;
+      background: #ffeef5; /* pastel pink */
+      color: #444;
+      text-align: center;
+    }
+    h1 {
+      font-size: 3em;
+      color: #ff8fb1; /* darker pastel pink */
+      margin-top: 50px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      margin: 20px;
+      font-size: 1.1em;
+      font-weight: bold;
+      border: none;
+      border-radius: 25px;
+      background: #ffb6d9;
+      color: white;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: transform 0.2s;
+    }
+    .btn:hover {
+      transform: scale(1.05);
+      background: #ff92c2;
+    }
+    #surprise, #openwhen {
+      display: none;
+      padding: 20px;
+      margin: 30px auto;
+      max-width: 800px;
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    }
+    #surprise p {
+      font-size: 1.1em;
+      line-height: 1.6;
+    }
+    .gallery {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin: 20px 0;
+    }
+    .gallery img {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 15px;
+      border: 3px solid #ffb6d9;
+    }
+    .hearts {
+      font-size: 2em;
+      color: #ff8fb1;
+      margin: 15px 0;
+    }
+    details {
+      margin: 15px 0;
+      padding: 15px;
+      background: #ffe6f1;
+      border-radius: 12px;
+      text-align: left;
+      cursor: pointer;
+    }
+    summary {
+      font-weight: bold;
+      color: #d94f85;
+      font-size: 1.1em;
+    }
+    .music {
+      margin: 25px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Home Page -->
+  <h1>Happy Birthday, simon! 🎀</h1>
+  <button class="btn" onclick="showSurprise()">Click here for your surprise 💝</button>
+
+  <!-- Surprise Message -->
+  <div id="surprise">
+    <h2>💌 My Message For You 💌</h2>
+    <p>
+      Dear simon,<br><br>
+      I know I write a lot of long paragraphs, but I genuinely mean every single word. thank you so much for staying with me this year. 
+      Every time I look back at the past, I realize how unhappy I was. You changed my life completely, and you changed me too. I’m so thankful for every moment.
+       You’ve brought me peace in place of fear and stress. simon , you don’t realize how incredibly grateful I am to have you in my life . You’re a blessing to me, a wish that came true, and I’m so lucky to have you. I would trade all my happiness just to meet you again. Thank you for putting up with me. I know I’m clingy as hell, I yap a lot, and maybe even exhaust you with all that since you’re not used to it. But please always remember that you’re my everything, 
+       and I can’t imagine a single day without you. The smallest things you do make me happy. Your very presence brightens my whole day.
+       I just hope you never get tired of me . Thank you for being the person I always wished for. i wish you a year filled with happiness, lots of laughter , and achievements. i truly hope from the bottom of my heart that this year will be the beginning og your success, and that you meet people who love you and support you anytime.
+      Happy Birthday, my dear simon! 🎂🎀💖
+    </p>
+
+    <!-- Spotify Music -->
+    <div class="music">
+      <iframe style="border-radius:12px" 
+        src="https://open.spotify.com/embed/track/5uNb9rApzVftxxwyOVwdy5?si=f4e2fa0a5cb8408a" 
+        width="100%" height="152" frameBorder="0" 
+        allowfullscreen="" 
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+        loading="lazy">
+      </iframe>
+    </div>
+
+
+
+    <div class="hearts">💖 💖 💖</div>
+
+    <button class="btn" onclick="showOpenWhen()">Continue ➡️</button>
+  </div>
+
+  <!-- Open When Section -->
+  <div id="openwhen">
+    <h2>📬 Open When…</h2>
+
+    <details>
+      <summary>…you feel sad 😔</summary>
+      <p>Remember you are so loved, simon.I'll always be by your side whenever you need me 💕</p>
+    </details>
+
+    <details>
+      <summary>…you need motivation 🌟</summary>
+      <p>You’ve come so far already. BITCH KEEP GOING THE FUCK ILL WHOOP YOUR ASS ✨</p>
+    </details>
+
+    <details>
+      <summary>…you're bored 💌</summary>
+      <p>Close your eyes, smile,NVM GET YOUR ASS HERE AND CALL ME HOE THE FUCK YOU WAITING FOR :3 💖</p>
+    </details>
+  </div>
+
+  <script>
+    function showSurprise() {
+      document.getElementById("surprise").style.display = "block";
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+    function showOpenWhen() {
+      document.getElementById("openwhen").style.display = "block";
+      document.getElementById("surprise").style.display = "none";
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  </script>
+ 
+ <style>
+  /* Heart styling */
+  .heart {
+    position: fixed;
+    width: 20px;
+    height: 20px;
+    background: red;
+    transform: rotate(-45deg);
+    animation: floatUp 5s linear infinite;
+    z-index: 9999;
+  }
+  
+  .heart::before,
+  .heart::after {
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: red;
+    border-radius: 50%;
+  }
+  
+  .heart::before {
+    top: -10px;
+    left: 0;
+  }
+  
+  .heart::after {
+    left: 10px;
+    top: 0;
+  }
+  
+  @keyframes floatUp {
+    0% {
+      transform: translateY(0) rotate(-45deg);
+      opacity: 1;
+    }
+    100% {
+      transform: translateY(-600px) rotate(-45deg);
+      opacity: 0;
+    }
+  }
+  </style>
+  
+  <script>
+  // Create hearts at random positions continuously
+  function createHeart() {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.style.left = Math.random() * window.innerWidth + "px";
+    heart.style.animationDuration = 4 + Math.random() * 3 + "s"; // random speed
+    document.body.appendChild(heart);
+    
+    // Remove heart after animation
+    setTimeout(() => {
+      heart.remove();
+    }, 7000);
+  }
+  
+  // Add hearts continuously every 500ms
+  setInterval(createHeart, 500);
+  </script>
+  
+
+</body>
+</html>
